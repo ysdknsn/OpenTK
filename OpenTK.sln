@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTK.View", "OpenTK.View\OpenTK.View.csproj", "{1F094E4A-DA61-4B3E-828D-193314D99F56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTK.Model", "OpenTK.Model\OpenTK.Model.csproj", "{C547DE1E-D908-4407-A3C8-DECCC56281DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTK.ViewModel", "OpenTK.ViewModel\OpenTK.ViewModel.csproj", "{2C35BCC9-D68E-4F3D-8419-52BCF734A9CF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "OpenTK.Test", "OpenTK.Test", "{61C37C34-D8CF-4686-AFA4-353BC00FEFC6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTK.Model.Test", "OpenTK.Model.Test\OpenTK.Model.Test.csproj", "{9BB8712D-09C1-4D73-B0BC-C1A2C32A0496}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTK.ViewModel.Test", "OpenTK.ViewModel.Test\OpenTK.ViewModel.Test.csproj", "{FB6B8BD4-E667-40B2-8B84-FA38C977D072}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F094E4A-DA61-4B3E-828D-193314D99F56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F094E4A-DA61-4B3E-828D-193314D99F56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F094E4A-DA61-4B3E-828D-193314D99F56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F094E4A-DA61-4B3E-828D-193314D99F56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C547DE1E-D908-4407-A3C8-DECCC56281DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C547DE1E-D908-4407-A3C8-DECCC56281DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C547DE1E-D908-4407-A3C8-DECCC56281DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C547DE1E-D908-4407-A3C8-DECCC56281DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C35BCC9-D68E-4F3D-8419-52BCF734A9CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C35BCC9-D68E-4F3D-8419-52BCF734A9CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C35BCC9-D68E-4F3D-8419-52BCF734A9CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C35BCC9-D68E-4F3D-8419-52BCF734A9CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BB8712D-09C1-4D73-B0BC-C1A2C32A0496}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BB8712D-09C1-4D73-B0BC-C1A2C32A0496}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BB8712D-09C1-4D73-B0BC-C1A2C32A0496}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BB8712D-09C1-4D73-B0BC-C1A2C32A0496}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB6B8BD4-E667-40B2-8B84-FA38C977D072}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB6B8BD4-E667-40B2-8B84-FA38C977D072}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB6B8BD4-E667-40B2-8B84-FA38C977D072}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB6B8BD4-E667-40B2-8B84-FA38C977D072}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9BB8712D-09C1-4D73-B0BC-C1A2C32A0496} = {61C37C34-D8CF-4686-AFA4-353BC00FEFC6}
+		{FB6B8BD4-E667-40B2-8B84-FA38C977D072} = {61C37C34-D8CF-4686-AFA4-353BC00FEFC6}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {704DD585-3612-4262-98DB-D3C5B8239C1A}
+	EndGlobalSection
+EndGlobal
