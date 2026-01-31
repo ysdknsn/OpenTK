@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTK.View", "OpenTK.View.csproj", "{1E35DF79-56B4-4C3D-9D57-50EE6D812AFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E35DF79-56B4-4C3D-9D57-50EE6D812AFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E35DF79-56B4-4C3D-9D57-50EE6D812AFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E35DF79-56B4-4C3D-9D57-50EE6D812AFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E35DF79-56B4-4C3D-9D57-50EE6D812AFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {62C59C16-FE3D-47CC-99D3-D685219B9F2E}
+	EndGlobalSection
+EndGlobal
