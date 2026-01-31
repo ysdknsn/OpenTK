@@ -55,6 +55,16 @@
   <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OpenTK.Model\OpenTK.Model.csproj">
+      <Project>{c547de1e-d908-4407-a3c8-deccc56281db}</Project>
+      <Name>OpenTK.Model</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OpenTK.ViewModel\OpenTK.ViewModel.csproj">
+      <Project>{2c35bcc9-d68e-4f3d-8419-52bcf734a9cf}</Project>
+      <Name>OpenTK.ViewModel</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(VSToolsPath)\TeamTest\Microsoft.TestTools.targets" Condition="Exists('$(VSToolsPath)\TeamTest\Microsoft.TestTools.targets')" />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">

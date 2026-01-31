@@ -76,5 +76,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OpenTK.ViewModel\OpenTK.ViewModel.csproj">
+      <Project>{2c35bcc9-d68e-4f3d-8419-52bcf734a9cf}</Project>
+      <Name>OpenTK.ViewModel</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

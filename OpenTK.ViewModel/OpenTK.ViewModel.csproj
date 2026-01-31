@@ -35,5 +35,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OpenTK.Model.Test\OpenTK.Model.Test.csproj">
+      <Project>{9bb8712d-09c1-4d73-b0bc-c1a2c32a0496}</Project>
+      <Name>OpenTK.Model.Test</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
